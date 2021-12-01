@@ -85,7 +85,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 02 | Quit App | "quit" | Application ends | App Ended |Success|
 | 03 | Add Product | "add", new ID and name | Product added | Success|
 | 04 | Add Product | "add", existing ID | Error Message |Product added | Failed|
-| 05 | Remove Product | "remove", existing ID | Product Removed | ID Removed |Product Removed |Success |
+| 05 | Remove Product | "remove", existing ID | Product Removed | ID Removed |Success |
 | 06 | Remove Product | "remove", non-existing ID | Error Message | Exception Occurred|Success |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Stock Increased By 4 | Success|
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  Stock Decreased By 4 | Success|
