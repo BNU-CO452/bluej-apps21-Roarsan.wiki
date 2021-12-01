@@ -101,9 +101,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 1 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-Roarsan/blob/master/app214-stock/test/test%20completed.txt)   
 
 ## Evaluation (10  Marks)
-*Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+
+1. The app can have user authentication.
+2. The app can improve on User Interface.
+3. The app need more features like: Maps,Barcode Scanner etc
+4. The app should display pictures of the products alongside their names to make the app easier to interact with.
+5. It need to have a dark mode.
