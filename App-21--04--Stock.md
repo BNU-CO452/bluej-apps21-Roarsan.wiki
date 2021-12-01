@@ -94,9 +94,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-[IJ Image](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IntelliJ_IDEA2.jpg)
-[IJ Image](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IntelliJ_IDEA2.jpg)
-[IJ Image](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IntelliJ_IDEA2.jpg)
+[ Image 1](https://github.com/BNU-CO452/bluej-apps21-Roarsan/blob/master/app214-stock/test/test1.png)
+[ Image 2](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IntelliJ_IDEA2.jpg)
+[ Image 3](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IntelliJ_IDEA2.jpg)
 
 [Tests 1 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-Roarsan/blob/master/app214-stock/test/test%20completed.txt)   
 
